@@ -3,9 +3,9 @@
 > A highly available, highly secured, highly scalable, and fault-tolerant three-tier web application deployed on Amazon Web Services.
 
 **Author:** Darshan Patil
-**GitHub:** [github.com/SubodhK143]((https://github.com/darshanpatil8799))  
-**LinkedIn:** [linkedin.com/in/subodh-kumar-aws-certified](https://www.linkedin.com/in/darshan-devops)  
-**Source Code:** [Three_Tire_App_On_AWS](https://github.com/darshanpatil8799/Three-Tier-Application-Project-on-AWS.git)
+**GitHub:** [github.com/darshanpatil8799](https://github.com/darshanpatil8799)  
+**LinkedIn:** [linkedin.com/in/darshan-devops](https://www.linkedin.com/in/darshan-devops)  
+**Source Code:** [Three-Tier-Application-Project-on-AWS](https://github.com/darshanpatil8799/Three-Tier-Application-Project-on-AWS)
 
 ---
 
@@ -188,7 +188,7 @@ Navigate to **VPC > Security Groups > Create Security Group** and create all 5 s
 1. Navigate to **S3 > Create Bucket** — choose a globally unique bucket name
 2. Clone the source code repository:
    ```bash
-   git clone https://github.com/Satyanarayan4434/Three_Tire_App_On_AWS.git
+   git clone https://github.com/darshanpatil8799/Three-Tier-Application-Project-on-AWS.git
    ```
 3. Upload the `application-code/` folder to the S3 bucket
 
@@ -440,4 +440,4 @@ Delete resources in the following order to avoid dependency errors:
 
 ---
 
-*Documentation by Subodh Kumar — [GitHub](https://github.com/SubodhK143) | [LinkedIn](https://www.linkedin.com/in/subodh-kumar-aws-certified/)*
+*Documentation by Darshan Patil — [GitHub](https://github.com/darshanpatil8799) | [LinkedIn](https://www.linkedin.com/in/darshan-devops)*
